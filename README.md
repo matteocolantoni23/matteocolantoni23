@@ -4,6 +4,10 @@ I study how statistical models can make reliable decisions with limited computat
 
 I completed a BSc in Mathematical and Computing Sciences for Artificial Intelligence at Bocconi University and am studying Financial Mathematics at LSE. In my bachelor's thesis with Giacomo Zanella, I studied data-driven schedules for masked diffusion models: estimating an information profile, bounding the cost of using that estimate, and proving that the exact finite-step schedule can be computed in $O(KN)$ using Monge structure.
 
+### Preprint
+
+- G. Nocerino, M. Colantoni, R. Sánchez-García, L. Dyballa. *[Blind Denoiser Selection Without Noise Identification](https://arxiv.org/abs/2611.40056)*. arXiv:2611.40056, 2026. Code: [blind-denoiser-selection](https://github.com/matteocolantoni23/blind-denoiser-selection).
+
 ### Selected work
 
 - **[Data-driven schedules for masked diffusion](https://github.com/matteocolantoni23/masked-diffusion-schedules)** — thesis companion code for Gaussian information profiles, exact schedule optimization, and online scheduling experiments.
